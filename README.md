@@ -1,21 +1,21 @@
 <div align="center">
 
 <!-- Animated Gradient Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Smith%20Kansara&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%E2%80%A2%20AI%2FML%20Enthusiast%20%E2%80%A2%20Builder&descAlignY=58&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Smith%20Kansara&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Builder&descAlignY=58&descSize=18" />
 
 <!-- Profile Image with Glow -->
 <img src="https://res.cloudinary.com/dgefqzw7h/image/upload/w_220,h_220,c_fill,r_max/f_auto,q_auto/c5d01a3d-a0bb-428a-ac9c-d1720401bb4e_urt6sg" alt="Smith Kansara" style="border-radius: 50%; border: 3px solid #02569B;" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=02569B&center=true&vCenter=true&width=600&lines=Crafting+beautiful+mobile+apps+%F0%9F%93%B1;Building+intelligent+AI+systems+%F0%9F%A4%96;Flutter+%7C+Python+%7C+Dart+%7C+ML;Turning+ideas+into+reality+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=02569B&center=true&vCenter=true&width=650&lines=Building+full-stack+web+%26+mobile+apps+%F0%9F%9A%80;Django+%7C+Flutter+%7C+Python+%7C+Dart;Designing+AI-powered+automation+systems+%F0%9F%A4%96;Enterprise+platforms+%7C+Agentic+workflows;Turning+ideas+into+production+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- Quick Info Badges -->
 <p>
-  <img src="https://img.shields.io/badge/📍-Vadodara,%20India-02569B?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/📍-Valsad,%20Gujarat,%20India-02569B?style=flat-square&labelColor=0D1117" />
   <a href="mailto:smithkansara23@gmail.com"><img src="https://img.shields.io/badge/📧-smithkansara23@gmail.com-EA4335?style=flat-square&labelColor=0D1117" /></a>
   <img src="https://komarev.com/ghpvc/?username=smith2311&style=flat-square&color=02569B&label=PROFILE+VIEWS&labelColor=0D1117" />
 </p>
@@ -29,12 +29,13 @@
 
 ```yaml
 name: Smith Kansara
-role: Flutter Developer & AI/ML Enthusiast
-location: Vadodara, Gujarat 🇮🇳
+role: Full-Stack Developer | AI & Automation Engineer
+location: Valsad, Gujarat 🇮🇳
 focus:
-  - Building cross-platform mobile experiences
-  - Designing AI-powered automation systems
-  - Crafting performant, beautiful interfaces
+  - Building enterprise web platforms with Django & Python
+  - Crafting cross-platform mobile apps with Flutter & Dart
+  - Designing AI-powered automation & agentic workflows
+  - Self-hosting infrastructure with Podman, n8n & MCP
 currently_learning: [Advanced LLM Agents, MCP Architecture, System Design]
 mantra: "Ship beautiful, intelligent, performant software."
 ```
@@ -45,32 +46,41 @@ mantra: "Ship beautiful, intelligent, performant software."
 
 <div align="center">
 
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django,python,html,css,js,bootstrap" />
+</p>
+
 ### 📱 Mobile Development
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin,swift" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin" />
 </p>
 
-### 💻 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,dart,js,ts,cpp" />
-</p>
-
-### 🤖 AI / ML
+### 🤖 AI / ML / Automation
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pytorch" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-00B4D8?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 </p>
 
-### 🗄️ Backend & Databases
+### 💻 Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase,mysql,sqlite,mongodb,postgres" />
+  <img src="https://skillicons.dev/icons?i=python,dart,java,js,ts,cpp" />
 </p>
 
-### 🧰 Tools & Workflow
+### 🗄️ Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,figma,git,github,docker,linux" />
+  <img src="https://skillicons.dev/icons?i=django,nodejs,firebase,mysql,sqlite,postgres" />
+</p>
+
+### 🧰 DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,vscode,androidstudio,postman,figma,git,github" />
+  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
 </p>
 
 </div>
@@ -157,9 +167,10 @@ End-to-end **36-workflow n8n automation system** for the complete sales pipeline
 | Skill | Level | Progress |
 |:------|:-----:|:---------|
 | **Flutter & Dart** | Expert | `████████████████████` 100% |
+| **Django & Python** | Expert | `███████████████████░` 95% |
+| **AI & Automation (n8n, MCP)** | Expert | `███████████████████░` 95% |
 | **Git & GitHub** | Expert | `███████████████████░` 95% |
 | **Firebase & REST APIs** | Advanced | `██████████████████░░` 90% |
-| **Python & ML** | Advanced | `█████████████████░░░` 85% |
 | **MySQL & SQLite** | Advanced | `█████████████████░░░` 85% |
 
 </div>
@@ -208,7 +219,7 @@ End-to-end **36-workflow n8n automation system** for the complete sales pipeline
 
 <br/><br/>
 
-> *"I enjoy turning ideas into **beautiful mobile apps** and **intelligent systems** — and learning **new technologies** every day."*
+> *"I enjoy turning ideas into **full-stack platforms**, **beautiful mobile apps** and **intelligent automation** — and learning **new technologies** every day."*
 
 <br/>
 
